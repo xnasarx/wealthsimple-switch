@@ -1,0 +1,17 @@
+body {
+    background-color: #FFFFFF;
+}
+
+h1, h2, h3 {
+    color: #000000;
+}
+
+button {
+    background-color: #00D26A !important;
+    color: #FFFFFF !important;
+    border-radius: 6px !important;
+}
+
+.stButton>button:hover {
+    opacity: 0.9;
+}
